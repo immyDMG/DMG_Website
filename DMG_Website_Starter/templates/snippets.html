@@ -1,0 +1,29 @@
+# Snippets (copy/paste)
+
+## WhatsApp Click-to-Chat (replace number/message)
+```html
+<a href="https://wa.me/27714748889?text=Hi%20DMG%2C%20I%27d%20like%20a%20website" target="_blank" rel="noopener"
+   class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 text-white">
+  <span>WhatsApp Us</span>
+</a>
+```
+
+## Payment Link Button (replace with client's link)
+```html
+<a href="https://payment-link.example" target="_blank" rel="noopener"
+   class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border">
+  <span>Pay Now</span>
+</a>
+```
+
+## Netlify Form (contact form without a server)
+> Works only when deployed on Netlify.
+```html
+<form name="contact" method="POST" data-netlify="true">
+  <input type="hidden" name="form-name" value="contact">
+  <label>Name <input class="border p-2 rounded" type="text" name="name" required></label>
+  <label>Email <input class="border p-2 rounded" type="email" name="email" required></label>
+  <label>Message <textarea class="border p-2 rounded" name="message" rows="4" required></textarea></label>
+  <button class="mt-2 px-4 py-2 rounded bg-blue-600 text-white">Send</button>
+</form>
+```
